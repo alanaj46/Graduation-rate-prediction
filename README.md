@@ -1,10 +1,7 @@
 # Black Student Graduation Rate Prediction
 
 ## Project Overview
-This project predicts Black student six-year graduation rates across 
-four-year universities in the United States using IPEDS data. 
-Three models are compared: a mean predictor baseline, 
-Ridge Regression, and Random Forest.
+This project predicts Black student six-year graduation rates across four-year universities, comparing HBCUs (Historically Black Colleges and Universities) and PWIs. Three models are compared: a mean predictor baseline, Ridge Regression, and Random Forest.
 
 ## How to Run
 1. Download graduation_analysis.R and universities.csv and place 
@@ -33,5 +30,5 @@ https://nces.ed.gov/ipeds
 - NC A&T prediction: ~38%
 
 ## Key Findings
-Feature importance results show that tuition cost is a much stronger predictor of graduation rates than whether an institution is a Historically Black College/University (HBCU) or a Predominately White Institution (PWI). This suggests that universities that charge more in tuition have more money to invest in resources and support systems to help black students be successful. 
+Feature importance results show that tuition cost is a much stronger predictor of graduation rates than whether an institution is an HBCU or PWI. This suggests that universities that charge more in tuition have more money to invest in resources and support systems to help black students be successful. 
 
