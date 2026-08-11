@@ -10,8 +10,8 @@ Ridge Regression, and Random Forest.
 1. Download graduation_analysis.R and universities.csv and place 
    them in the same folder
 2. Open graduation_analysis.R in RStudio
-3. Select all code (Ctrl+A or Cmd+A)
-4. Run it (Ctrl+Enter or Cmd+Enter)
+3. Select all code 
+4. Run it
 5. Results will print in the console and a feature importance 
    plot will appear
 
