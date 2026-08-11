@@ -1,7 +1,7 @@
 # Black Student Graduation Rate Prediction
 
 ## Project Overview
-This project predicts Black student six-year graduation rates across four-year universities, comparing HBCUs (Historically Black Colleges and Universities) and PWIs. Three models are compared: a mean predictor baseline, Ridge Regression, and Random Forest.
+This project predicts Black student six-year graduation rates across four-year universities, comparing Historically Black Colleges and Universities (HBCUs) and Predominately White Institutions (PWIs). Three models are compared: a mean predictor baseline, Ridge Regression, and Random Forest.
 
 ## How to Run
 1. Download graduation_analysis.R and universities.csv and place 
