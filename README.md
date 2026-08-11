@@ -31,3 +31,7 @@ https://nces.ed.gov/ipeds
 - Random Forest MAE: ~12.02
 - Feature importance plot
 - NC A&T prediction: ~38%
+
+## Key Findings
+Feature importance results show that tuition cost is a much stronger predictor of graduation rates than whether an institution is a Historically Black College/University (HBCU) or a Predominately White Institution (PWI). This suggests that universities that charge more in tuition have more money to invest in resources and support systems to help black students be successful. 
+
